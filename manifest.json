@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "InstaSafe Unfollow Assistant",
+  "version": "1.0",
+  "description": "Safely find and unfollow accounts that don't follow you back on Instagram.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.instagram.com/*"
+  ],
+  "action": {
+    "default_title": "Open Unfollow Dashboard"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}

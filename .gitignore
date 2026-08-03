@@ -1,0 +1,11 @@
+# Ignore personal Instagram export data for privacy
+*.json
+*.zip
+
+# Do NOT ignore the extension manifest
+!manifest.json
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
